@@ -20,7 +20,8 @@ apps="$apps com.micropythonos.confetti"
 apps="$apps com.micropythonos.imu com.micropythonos.time_of_flight com.micropythonos.lora_chat com.micropythonos.ir_remote com.micropythonos.showbattery"
 # audio:
 # com.micropythonos.thefreelanternplayer needs work
-apps="$apps com.micropythonos.musicplayer com.micropythonos.soundrecorder"
+#apps="$apps com.micropythonos.musicplayer com.micropythonos.soundrecorder"
+apps="$apps com.micropythonos.media_player com.micropythonos.soundrecorder"
 # games:
 apps="$apps com.micropythonos.connect4 com.quasikili.quasibird com.micropythonos.lights_out com.micropythonos.memory com.micropythonos.breakout com.micropythonos.sorter"
 # comms:
